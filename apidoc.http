@@ -1,0 +1,71 @@
+# api call for addition
+### 
+POST http://127.0.0.1:8000/api/addition/
+Content-Type: application/json
+
+{
+    "num1" : 100,
+    "num2" : 200
+
+}
+
+# api call for subtraction
+###
+POST http://127.0.0.1:8000/api/subtraction/
+Content-Type: application/json
+
+{
+    "num1" : 200,
+    "num2" : 100
+}
+
+# api call for multiplication 
+###
+POST  http://127.0.0.1:8000/api/multiplication/
+Content-Type: application/json
+
+{
+    "num1" : 200,
+    "num2" : 50
+}
+
+
+# api call for division
+###
+POST  http://127.0.0.1:8000/api/division/
+Content-Type: application/json
+
+{
+
+    "num1" : 200,
+    "num2" : 100
+}
+
+# api call for floor division
+###
+post http://127.0.0.1:8000/api/floordivision/
+Content-Type: application/json
+
+{
+    "num1" : 200,
+    "num2" : 100
+}
+
+# api for cube
+###
+POST  http://127.0.0.1:8000/api/cube/
+Content-Type: application/json
+
+{
+    "num1" : 3
+}
+
+# api for odd even
+###
+POST http://127.0.0.1:8000/api/oddeven/
+Content-Type: application/json
+
+{
+    "num1" : 4
+}
+
